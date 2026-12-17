@@ -1,0 +1,28 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "MCCompanion Votes",
+    "description": "Vote rewards from mccompanion.net for Bedrock Dedicated Server",
+    "uuid": "45e32cd6-c53a-4677-b9dd-f3f8d38af173",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 90]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "7e08f199-c311-4e40-ba42-4198d7c3a566",
+      "entry": "scripts/main.js",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    { "module_name": "@minecraft/server", "version": "2.9.0" },
+    { "module_name": "@minecraft/server-net", "version": "1.0.0-beta" },
+    { "module_name": "@minecraft/server-admin", "version": "1.0.0-beta" }
+  ],
+  "metadata": {
+    "authors": ["MCCompanion"],
+    "url": "https://mccompanion.net"
+  }
+}

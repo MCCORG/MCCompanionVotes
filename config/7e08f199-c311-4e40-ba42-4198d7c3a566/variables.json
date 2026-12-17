@@ -1,0 +1,11 @@
+{
+  "api_base": "https://api.mccompanion.net",
+  "poll_seconds": 30,
+  "vote_url": "https://mccompanion.net/vote/your-server",
+  "reward_commands": [
+    "give \"{player}\" diamond 3",
+    "xp 100 \"{player}\""
+  ],
+  "player_message": "§aThanks for voting on MCCompanion!",
+  "broadcast_message": "§e{player} §7voted on §bMCCompanion§7!"
+}
